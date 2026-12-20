@@ -4,6 +4,12 @@
 
 A research study of groundwater storage variation in the Cauvery basin over 2003–2022, using GRACE-derived total water storage and GLDAS hydrological variables.
 
+## Reading the figures
+
+Compare the same part of the basin in two annual panels before interpreting the full series. Check the reference period, units and missing months. Rainfall and storage evolve on different timescales, so simultaneous movement alone cannot establish causality.
+
+The available images support visual inspection. Reproduction requires the original product versions, basin mask, temporal alignment and processing scripts.
+
 ## Research workflow
 
 ```mermaid
@@ -46,4 +52,4 @@ The repository includes maps for 2003–2022 and supporting analytical figures. 
 
 The published repository is primarily a research-output archive, not an executable pipeline. Reproduction requires original NetCDF products, basin geometry, unit conversions, temporal alignment, interpolation settings and the original calculation methodology. GRACE resolution, missing months and hydrological model uncertainty limit interpretation. Surface runoff is a flux, not a storage term; its treatment in the groundwater calculation must be validated. The analysis was not rerun during documentation review.
 
-Author: [Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7)
+[Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7) · [LinkedIn](https://www.linkedin.com/in/lokeshkannarajaram/) · [Portfolio](https://lokeshkanna7.github.io/Lokesh-kanna-rajaram/)
